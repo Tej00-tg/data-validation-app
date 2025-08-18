@@ -1,0 +1,16 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ValidatorLib", "ValidatorLib\ValidatorLib.csproj", "{B2224D5D-AE08-4843-BA7D-2748896FDBAF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ValidationFunctionApp", "ValidationFunctionApp\ValidationFunctionApp.csproj", "{CF9CB6FA-B862-4435-A9CD-41A94F56F7DF}"
+EndProject
+Global
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B1BC9399-51F7-48CF-B5D1-71B0446339FC}
+	EndGlobalSection
+EndGlobal
